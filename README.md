@@ -1,2 +1,2 @@
-# sandhya-2O_bot
+@Sandhy2O_bot
 My personal AI girlfriend Telegram bot
